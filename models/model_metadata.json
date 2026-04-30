@@ -1,0 +1,34 @@
+{
+  "best_model": "Decision Tree",
+  "best_f1_score": 0.5626335752118197,
+  "target_variable": "dropout",
+  "features_used": [
+    "age",
+    "gender",
+    "location",
+    "family_income",
+    "internet_access",
+    "electricity_reliability",
+    "transport_time",
+    "study_hours",
+    "attendance_rate",
+    "lms_logins",
+    "previous_grade",
+    "fees_paid",
+    "part_time_job",
+    "stress_level",
+    "academic_engagement",
+    "socio_economic_risk"
+  ],
+  "training_samples": 418859,
+  "test_samples": 104715,
+  "dropout_rate": 0.6465618995595656,
+  "random_state": 42,
+  "model_metrics": {
+    "accuracy": 0.5055627178532206,
+    "precision": 0.6571811974582626,
+    "recall": 0.4918691381729562,
+    "f1_score": 0.5626335752118197,
+    "roc_auc": 0.5143084330373668
+  }
+}

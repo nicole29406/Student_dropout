@@ -1,0 +1,5 @@
+.claude/
+outputs/processed_student_data.csv
+__pycache__/
+*.pyc
+.env
